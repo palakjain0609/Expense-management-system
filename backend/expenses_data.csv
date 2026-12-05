@@ -1,0 +1,221 @@
+Expense_ID,Full_Name,Expense_Date,Amount,Category,Description,Status,Created_At,Updated_At
+1,Rohan Verma,2026-09-14,750.0,Travel,Client site visit cab fare (Uber/Ola),Pending,2026-09-14 12:08:00,2026-09-14 12:08:00
+2,Emily Carter,2026-09-01,350.0,Travel,Local metro and bus pass for fieldwork,Rejected,2026-09-01 10:37:00,2026-09-05 11:37:00
+3,Arjun Nair,2026-11-07,1750.0,Food,Meals during two-day training conference,Pending,2026-11-07 12:45:00,2026-11-07 12:45:00
+4,Sofia Martinez,2026-09-12,650.0,Other,Printing and binding of project proposal,Approved,2026-09-12 13:51:00,2026-09-13 15:51:00
+5,Liam O'Connor,2026-10-30,3600.0,Food,Team working dinner during release week,Approved,2026-10-30 10:24:00,2026-10-31 13:24:00
+6,Neha Patel,2026-11-01,260.0,Travel,Local metro and bus pass for fieldwork,Approved,2026-11-01 15:05:00,2026-11-04 20:05:00
+7,Noah Kim,2026-11-10,700.0,Travel,Client site visit cab fare (Uber/Ola),Pending,2026-11-10 13:05:00,2026-11-10 13:05:00
+8,Hannah Brooks,2026-08-17,1620.0,Food,Client lunch meeting at business cafe,Pending,2026-08-17 14:10:00,2026-08-17 14:10:00
+9,Rohan Verma,2026-10-18,4900.0,Accommodation,Business hotel booking for annual summit,Approved,2026-10-18 10:38:00,2026-10-20 15:38:00
+10,Emily Carter,2026-10-06,840.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-10-06 17:14:00,2026-10-09 18:14:00
+11,Arjun Nair,2026-08-23,10900.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-08-23 18:56:00,2026-08-23 18:56:00
+12,Sofia Martinez,2026-09-04,6300.0,Accommodation,Business hotel booking for annual summit,Approved,2026-09-04 16:09:00,2026-09-07 18:09:00
+13,Liam O'Connor,2026-09-27,12600.0,Accommodation,Extended stay accommodation for site deployment,Approved,2026-09-27 11:32:00,2026-10-01 12:32:00
+14,Neha Patel,2026-11-15,380.0,Food,Coffee and refreshments for vendor workshop,Approved,2026-11-15 18:29:00,2026-11-18 23:29:00
+15,Noah Kim,2026-09-08,799.0,Other,Mobile data top-up for field travel,Approved,2026-09-08 13:27:00,2026-09-10 17:27:00
+16,Hannah Brooks,2026-10-01,950.0,Food,Meals during two-day training conference,Rejected,2026-10-01 13:53:00,2026-10-03 15:53:00
+17,Rohan Verma,2026-09-26,530.0,Other,Courier charges for signed client contracts,Approved,2026-09-26 09:07:00,2026-09-29 12:07:00
+18,Emily Carter,2026-11-04,200.0,Other,Courier charges for signed client contracts,Approved,2026-11-04 10:48:00,2026-11-06 12:48:00
+19,Arjun Nair,2026-11-13,10200.0,Accommodation,Extended stay accommodation for site deployment,Rejected,2026-11-13 12:45:00,2026-11-16 16:45:00
+20,Sofia Martinez,2026-08-11,450.0,Other,Printing and binding of project proposal,Pending,2026-08-11 10:21:00,2026-08-11 10:21:00
+21,Liam O'Connor,2026-12-02,2900.0,Other,Conference registration pass,Approved,2026-12-02 09:04:00,2026-12-03 11:04:00
+22,Neha Patel,2026-08-16,8800.0,Accommodation,Two-night hotel stay for client onboarding,Pending,2026-08-16 16:13:00,2026-08-16 16:13:00
+23,Noah Kim,2026-09-26,1700.0,Food,Meals during two-day training conference,Approved,2026-09-26 16:51:00,2026-09-30 18:51:00
+24,Hannah Brooks,2026-09-11,520.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-09-11 09:43:00,2026-09-12 10:43:00
+25,Rohan Verma,2026-08-24,5400.0,Travel,Domestic flight ticket for project kickoff,Pending,2026-08-24 16:08:00,2026-08-24 16:08:00
+26,Emily Carter,2026-10-11,320.0,Food,Breakfast during outstation business trip,Pending,2026-10-11 10:28:00,2026-10-11 10:28:00
+27,Arjun Nair,2026-08-23,180.0,Other,Courier charges for signed client contracts,Approved,2026-08-23 17:53:00,2026-08-24 18:53:00
+28,Sofia Martinez,2026-10-13,1250.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Rejected,2026-10-13 09:10:00,2026-10-17 10:10:00
+29,Liam O'Connor,2026-08-08,520.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-08-08 17:42:00,2026-08-12 19:42:00
+30,Neha Patel,2026-11-07,2200.0,Travel,Fuel reimbursement for client travel,Pending,2026-11-07 14:03:00,2026-11-07 14:03:00
+31,Noah Kim,2026-11-28,1100.0,Other,Printing and binding of project proposal,Rejected,2026-11-28 17:10:00,2026-11-29 22:10:00
+32,Hannah Brooks,2026-11-26,580.0,Other,Courier charges for signed client contracts,Rejected,2026-11-26 15:07:00,2026-11-28 20:07:00
+33,Rohan Verma,2026-11-24,1070.0,Office Supplies,Desk organizer and filing folders,Approved,2026-11-24 13:13:00,2026-11-27 15:13:00
+34,Emily Carter,2026-11-18,11500.0,Accommodation,Extended stay accommodation for site deployment,Rejected,2026-11-18 10:00:00,2026-11-22 15:00:00
+35,Arjun Nair,2026-09-27,1200.0,Food,Meals during two-day training conference,Pending,2026-09-27 14:56:00,2026-09-27 14:56:00
+36,Sofia Martinez,2026-11-26,270.0,Food,Breakfast during outstation business trip,Pending,2026-11-26 17:45:00,2026-11-26 17:45:00
+37,Liam O'Connor,2026-10-27,1500.0,Other,Conference registration pass,Approved,2026-10-27 17:19:00,2026-10-28 19:19:00
+38,Neha Patel,2026-08-13,290.0,Travel,Local metro and bus pass for fieldwork,Pending,2026-08-13 13:38:00,2026-08-13 13:38:00
+39,Noah Kim,2026-11-08,4800.0,Accommodation,Business hotel booking for annual summit,Approved,2026-11-08 13:57:00,2026-11-09 14:57:00
+40,Hannah Brooks,2026-11-29,980.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Approved,2026-11-29 13:10:00,2026-12-03 18:10:00
+41,Rohan Verma,2026-12-03,840.0,Travel,Client site visit cab fare (Uber/Ola),Approved,2026-12-03 11:34:00,2026-12-04 14:34:00
+42,Emily Carter,2026-11-18,1580.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Rejected,2026-11-18 09:57:00,2026-11-21 11:57:00
+43,Arjun Nair,2026-10-20,500.0,Other,Printing and binding of project proposal,Rejected,2026-10-20 12:55:00,2026-10-22 14:55:00
+44,Sofia Martinez,2026-11-12,10600.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-11-12 10:24:00,2026-11-12 10:24:00
+45,Liam O'Connor,2026-08-15,390.0,Travel,Airport shuttle and parking charges,Pending,2026-08-15 16:22:00,2026-08-15 16:22:00
+46,Neha Patel,2026-10-26,1250.0,Food,Team working dinner during release week,Approved,2026-10-26 15:21:00,2026-10-29 16:21:00
+47,Noah Kim,2026-09-13,1150.0,Other,Printing and binding of project proposal,Approved,2026-09-13 09:07:00,2026-09-16 11:07:00
+48,Hannah Brooks,2026-11-21,850.0,Other,Printing and binding of project proposal,Approved,2026-11-21 14:27:00,2026-11-22 18:27:00
+49,Rohan Verma,2026-11-29,2500.0,Office Supplies,Printer ink cartridges and A4 paper reams,Rejected,2026-11-29 17:43:00,2026-12-01 20:43:00
+50,Emily Carter,2026-09-10,4300.0,Accommodation,Overnight lodging for regional audit,Rejected,2026-09-10 13:32:00,2026-09-13 17:32:00
+51,Arjun Nair,2026-09-06,4400.0,Accommodation,Business hotel booking for annual summit,Approved,2026-09-06 15:43:00,2026-09-08 20:43:00
+52,Sofia Martinez,2026-09-25,1380.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Pending,2026-09-25 18:38:00,2026-09-25 18:38:00
+53,Liam O'Connor,2026-09-12,13100.0,Accommodation,Extended stay accommodation for site deployment,Approved,2026-09-12 12:32:00,2026-09-16 14:32:00
+54,Neha Patel,2026-09-30,299.0,Other,Mobile data top-up for field travel,Rejected,2026-09-30 12:43:00,2026-10-03 14:43:00
+55,Noah Kim,2026-12-01,7200.0,Travel,Domestic flight ticket for project kickoff,Approved,2026-12-01 10:29:00,2026-12-05 15:29:00
+56,Hannah Brooks,2026-10-02,1650.0,Office Supplies,Ergonomic wireless mouse and keyboard,Approved,2026-10-02 09:57:00,2026-10-03 13:57:00
+57,Rohan Verma,2026-08-24,350.0,Other,Printing and binding of project proposal,Approved,2026-08-24 10:29:00,2026-08-26 14:29:00
+58,Emily Carter,2026-09-17,1150.0,Other,Printing and binding of project proposal,Approved,2026-09-17 11:47:00,2026-09-21 15:47:00
+59,Arjun Nair,2026-08-19,10500.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-08-19 10:45:00,2026-08-19 10:45:00
+60,Sofia Martinez,2026-10-29,280.0,Food,Breakfast during outstation business trip,Approved,2026-10-29 17:05:00,2026-10-31 19:05:00
+61,Liam O'Connor,2026-09-07,1400.0,Food,Team working dinner during release week,Approved,2026-09-07 14:34:00,2026-09-11 18:34:00
+62,Neha Patel,2026-08-20,2350.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Approved,2026-08-20 09:54:00,2026-08-24 13:54:00
+63,Noah Kim,2026-10-27,1800.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Approved,2026-10-27 17:51:00,2026-10-29 21:51:00
+64,Hannah Brooks,2026-10-10,2050.0,Office Supplies,Printer ink cartridges and A4 paper reams,Approved,2026-10-10 15:46:00,2026-10-12 19:46:00
+65,Rohan Verma,2026-09-27,620.0,Travel,Airport shuttle and parking charges,Approved,2026-09-27 09:05:00,2026-10-01 11:05:00
+66,Emily Carter,2026-11-28,11600.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-11-28 14:21:00,2026-11-28 14:21:00
+67,Arjun Nair,2026-08-29,730.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Rejected,2026-08-29 15:16:00,2026-08-30 19:16:00
+68,Sofia Martinez,2026-11-28,3600.0,Accommodation,Business hotel booking for annual summit,Approved,2026-11-28 09:48:00,2026-11-29 11:48:00
+69,Liam O'Connor,2026-09-16,1600.0,Food,Team working dinner during release week,Approved,2026-09-16 10:36:00,2026-09-18 14:36:00
+70,Neha Patel,2026-11-13,2200.0,Other,Conference registration pass,Approved,2026-11-13 11:19:00,2026-11-14 16:19:00
+71,Noah Kim,2026-09-22,2050.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Pending,2026-09-22 18:44:00,2026-09-22 18:44:00
+72,Hannah Brooks,2026-08-20,1420.0,Food,Client lunch meeting at business cafe,Rejected,2026-08-20 18:51:00,2026-08-21 23:51:00
+73,Rohan Verma,2026-09-27,290.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-09-27 14:00:00,2026-10-01 18:00:00
+74,Emily Carter,2026-10-19,2550.0,Office Supplies,Ergonomic wireless mouse and keyboard,Pending,2026-10-19 17:41:00,2026-10-19 17:41:00
+75,Arjun Nair,2026-10-31,4500.0,Other,Conference registration pass,Approved,2026-10-31 18:17:00,2026-11-03 20:17:00
+76,Sofia Martinez,2026-08-14,2650.0,Office Supplies,Ergonomic wireless mouse and keyboard,Approved,2026-08-14 15:21:00,2026-08-15 19:21:00
+77,Liam O'Connor,2026-10-03,430.0,Food,Breakfast during outstation business trip,Pending,2026-10-03 13:56:00,2026-10-03 13:56:00
+78,Neha Patel,2026-09-19,8900.0,Accommodation,Two-night hotel stay for client onboarding,Rejected,2026-09-19 10:15:00,2026-09-23 14:15:00
+79,Noah Kim,2026-09-13,2200.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Pending,2026-09-13 13:14:00,2026-09-13 13:14:00
+80,Hannah Brooks,2026-10-14,390.0,Food,Breakfast during outstation business trip,Approved,2026-10-14 16:35:00,2026-10-17 20:35:00
+81,Rohan Verma,2026-09-06,440.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Pending,2026-09-06 10:46:00,2026-09-06 10:46:00
+82,Emily Carter,2026-11-10,10300.0,Accommodation,Two-night hotel stay for client onboarding,Approved,2026-11-10 11:12:00,2026-11-12 15:12:00
+83,Arjun Nair,2026-08-29,3300.0,Other,Conference registration pass,Rejected,2026-08-29 12:18:00,2026-08-31 15:18:00
+84,Sofia Martinez,2026-12-03,2300.0,Other,Software license renewal for design utility,Pending,2026-12-03 09:35:00,2026-12-03 09:35:00
+85,Liam O'Connor,2026-10-28,430.0,Food,Coffee and refreshments for vendor workshop,Rejected,2026-10-28 18:18:00,2026-11-01 22:18:00
+86,Neha Patel,2026-11-11,1870.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Pending,2026-11-11 10:25:00,2026-11-11 10:25:00
+87,Noah Kim,2026-10-03,650.0,Travel,Fuel reimbursement for client travel,Pending,2026-10-03 18:19:00,2026-10-03 18:19:00
+88,Hannah Brooks,2026-11-24,2070.0,Food,Client lunch meeting at business cafe,Approved,2026-11-24 18:38:00,2026-11-26 23:38:00
+89,Rohan Verma,2026-08-10,800.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-08-10 15:19:00,2026-08-11 20:19:00
+90,Emily Carter,2026-09-15,390.0,Food,Breakfast during outstation business trip,Pending,2026-09-15 12:11:00,2026-09-15 12:11:00
+91,Arjun Nair,2026-09-25,4200.0,Travel,Domestic flight ticket for project kickoff,Approved,2026-09-25 18:30:00,2026-09-28 19:30:00
+92,Sofia Martinez,2026-09-05,8400.0,Accommodation,Extended stay accommodation for site deployment,Approved,2026-09-05 13:50:00,2026-09-07 17:50:00
+93,Liam O'Connor,2026-11-06,440.0,Food,Breakfast during outstation business trip,Pending,2026-11-06 09:10:00,2026-11-06 09:10:00
+94,Neha Patel,2026-08-25,3600.0,Accommodation,Overnight lodging for regional audit,Pending,2026-08-25 13:44:00,2026-08-25 13:44:00
+95,Noah Kim,2026-10-14,13100.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-10-14 09:56:00,2026-10-14 09:56:00
+96,Hannah Brooks,2026-10-10,2200.0,Accommodation,Overnight lodging for regional audit,Pending,2026-10-10 18:37:00,2026-10-10 18:37:00
+97,Rohan Verma,2026-12-02,10400.0,Accommodation,Two-night hotel stay for client onboarding,Approved,2026-12-02 16:33:00,2026-12-05 10:00:00
+98,Emily Carter,2026-10-10,2350.0,Office Supplies,Printer ink cartridges and A4 paper reams,Approved,2026-10-10 14:20:00,2026-10-11 16:20:00
+99,Arjun Nair,2026-09-07,670.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Rejected,2026-09-07 17:02:00,2026-09-11 18:02:00
+100,Sofia Martinez,2026-10-24,570.0,Travel,Airport shuttle and parking charges,Rejected,2026-10-24 09:42:00,2026-10-28 13:42:00
+101,Liam O'Connor,2026-09-29,13100.0,Accommodation,Extended stay accommodation for site deployment,Approved,2026-09-29 12:17:00,2026-10-01 15:17:00
+102,Neha Patel,2026-11-19,310.0,Travel,Local metro and bus pass for fieldwork,Approved,2026-11-19 11:19:00,2026-11-20 16:19:00
+103,Noah Kim,2026-11-06,320.0,Travel,Airport shuttle and parking charges,Approved,2026-11-06 11:31:00,2026-11-09 16:31:00
+104,Hannah Brooks,2026-08-20,1300.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Approved,2026-08-20 11:24:00,2026-08-22 16:24:00
+105,Rohan Verma,2026-10-30,840.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-10-30 13:52:00,2026-10-31 16:52:00
+106,Emily Carter,2026-09-21,2600.0,Office Supplies,Ergonomic wireless mouse and keyboard,Approved,2026-09-21 14:21:00,2026-09-25 18:21:00
+107,Arjun Nair,2026-09-06,1400.0,Food,Meals during two-day training conference,Pending,2026-09-06 15:02:00,2026-09-06 15:02:00
+108,Sofia Martinez,2026-10-25,1550.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Rejected,2026-10-25 11:31:00,2026-10-26 13:31:00
+109,Liam O'Connor,2026-08-15,2500.0,Office Supplies,Printer ink cartridges and A4 paper reams,Rejected,2026-08-15 09:46:00,2026-08-17 13:46:00
+110,Neha Patel,2026-10-05,4100.0,Accommodation,Overnight lodging for regional audit,Approved,2026-10-05 10:54:00,2026-10-08 15:54:00
+111,Noah Kim,2026-09-15,390.0,Office Supplies,Desk organizer and filing folders,Approved,2026-09-15 12:40:00,2026-09-18 14:40:00
+112,Hannah Brooks,2026-11-22,350.0,Travel,Airport shuttle and parking charges,Approved,2026-11-22 09:02:00,2026-11-25 10:02:00
+113,Rohan Verma,2026-10-18,1950.0,Office Supplies,Ergonomic wireless mouse and keyboard,Approved,2026-10-18 18:43:00,2026-10-20 20:43:00
+114,Emily Carter,2026-09-17,650.0,Office Supplies,Desk organizer and filing folders,Approved,2026-09-17 18:09:00,2026-09-19 22:09:00
+115,Arjun Nair,2026-11-02,430.0,Travel,Airport shuttle and parking charges,Approved,2026-11-02 11:04:00,2026-11-06 14:04:00
+116,Sofia Martinez,2026-09-07,11300.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-09-07 15:54:00,2026-09-07 15:54:00
+117,Liam O'Connor,2026-10-04,6600.0,Travel,Domestic flight ticket for project kickoff,Approved,2026-10-04 18:18:00,2026-10-07 19:18:00
+118,Neha Patel,2026-12-03,530.0,Other,Courier charges for signed client contracts,Approved,2026-12-03 13:49:00,2026-12-05 18:49:00
+119,Noah Kim,2026-09-14,1200.0,Food,Meals during two-day training conference,Approved,2026-09-14 11:40:00,2026-09-15 12:40:00
+120,Hannah Brooks,2026-11-30,799.0,Other,Mobile data top-up for field travel,Pending,2026-11-30 13:20:00,2026-11-30 13:20:00
+121,Rohan Verma,2026-08-31,1800.0,Office Supplies,Ergonomic wireless mouse and keyboard,Pending,2026-08-31 17:56:00,2026-08-31 17:56:00
+122,Emily Carter,2026-10-19,3200.0,Other,Conference registration pass,Rejected,2026-10-19 13:58:00,2026-10-23 16:58:00
+123,Arjun Nair,2026-10-06,9000.0,Travel,Domestic flight ticket for project kickoff,Rejected,2026-10-06 15:54:00,2026-10-09 16:54:00
+124,Sofia Martinez,2026-11-01,440.0,Other,Courier charges for signed client contracts,Approved,2026-11-01 13:37:00,2026-11-05 16:37:00
+125,Liam O'Connor,2026-10-05,1500.0,Travel,Fuel reimbursement for client travel,Rejected,2026-10-05 12:41:00,2026-10-06 16:41:00
+126,Neha Patel,2026-11-20,740.0,Food,Client lunch meeting at business cafe,Approved,2026-11-20 16:07:00,2026-11-21 18:07:00
+127,Noah Kim,2026-10-07,9400.0,Accommodation,Extended stay accommodation for site deployment,Rejected,2026-10-07 10:53:00,2026-10-11 15:53:00
+128,Hannah Brooks,2026-11-30,6000.0,Accommodation,Business hotel booking for annual summit,Approved,2026-11-30 12:54:00,2026-12-03 13:54:00
+129,Rohan Verma,2026-08-11,8100.0,Accommodation,Two-night hotel stay for client onboarding,Pending,2026-08-11 10:54:00,2026-08-11 10:54:00
+130,Emily Carter,2026-08-21,1500.0,Office Supplies,Printer ink cartridges and A4 paper reams,Approved,2026-08-21 18:01:00,2026-08-22 21:01:00
+131,Arjun Nair,2026-08-26,1700.0,Other,Software license renewal for design utility,Rejected,2026-08-26 17:13:00,2026-08-28 19:13:00
+132,Sofia Martinez,2026-08-26,320.0,Other,Courier charges for signed client contracts,Rejected,2026-08-26 11:08:00,2026-08-29 13:08:00
+133,Liam O'Connor,2026-11-18,1250.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Approved,2026-11-18 09:11:00,2026-11-21 10:11:00
+134,Neha Patel,2026-09-28,140.0,Travel,Local metro and bus pass for fieldwork,Approved,2026-09-28 14:32:00,2026-09-29 18:32:00
+135,Noah Kim,2026-11-29,599.0,Other,Mobile data top-up for field travel,Approved,2026-11-29 09:03:00,2026-12-03 13:03:00
+136,Hannah Brooks,2026-10-03,1100.0,Office Supplies,Printer ink cartridges and A4 paper reams,Approved,2026-10-03 11:04:00,2026-10-05 14:04:00
+137,Rohan Verma,2026-09-19,599.0,Other,Mobile data top-up for field travel,Approved,2026-09-19 15:06:00,2026-09-20 20:06:00
+138,Emily Carter,2026-10-08,730.0,Food,Coffee and refreshments for vendor workshop,Rejected,2026-10-08 15:26:00,2026-10-09 18:26:00
+139,Arjun Nair,2026-09-10,2600.0,Accommodation,Overnight lodging for regional audit,Approved,2026-09-10 16:04:00,2026-09-11 17:04:00
+140,Sofia Martinez,2026-11-22,6700.0,Accommodation,Business hotel booking for annual summit,Pending,2026-11-22 17:35:00,2026-11-22 17:35:00
+141,Liam O'Connor,2026-10-23,470.0,Travel,Airport shuttle and parking charges,Rejected,2026-10-23 15:55:00,2026-10-24 18:55:00
+142,Neha Patel,2026-11-21,2800.0,Other,Conference registration pass,Pending,2026-11-21 16:14:00,2026-11-21 16:14:00
+143,Noah Kim,2026-08-18,2070.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Approved,2026-08-18 13:36:00,2026-08-20 17:36:00
+144,Hannah Brooks,2026-08-08,6700.0,Accommodation,Two-night hotel stay for client onboarding,Pending,2026-08-08 13:58:00,2026-08-08 13:58:00
+145,Rohan Verma,2026-10-22,6700.0,Accommodation,Two-night hotel stay for client onboarding,Rejected,2026-10-22 18:42:00,2026-10-26 19:42:00
+146,Emily Carter,2026-11-23,2700.0,Other,Software license renewal for design utility,Approved,2026-11-23 14:10:00,2026-11-26 17:10:00
+147,Arjun Nair,2026-09-19,370.0,Travel,Client site visit cab fare (Uber/Ola),Pending,2026-09-19 18:03:00,2026-09-19 18:03:00
+148,Sofia Martinez,2026-09-09,1780.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Approved,2026-09-09 16:38:00,2026-09-13 20:38:00
+149,Liam O'Connor,2026-08-30,370.0,Other,Courier charges for signed client contracts,Approved,2026-08-30 13:43:00,2026-09-03 18:43:00
+150,Neha Patel,2026-11-06,420.0,Office Supplies,Desk organizer and filing folders,Pending,2026-11-06 13:13:00,2026-11-06 13:13:00
+151,Noah Kim,2026-08-28,270.0,Food,Breakfast during outstation business trip,Approved,2026-08-28 09:31:00,2026-09-01 11:31:00
+152,Hannah Brooks,2026-09-27,1650.0,Food,Meals during two-day training conference,Rejected,2026-09-27 14:04:00,2026-10-01 15:04:00
+153,Rohan Verma,2026-10-07,2120.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Approved,2026-10-07 15:45:00,2026-10-11 18:45:00
+154,Emily Carter,2026-12-02,6100.0,Accommodation,Business hotel booking for annual summit,Rejected,2026-12-02 14:05:00,2026-12-05 10:00:00
+155,Arjun Nair,2026-09-20,450.0,Office Supplies,Desk organizer and filing folders,Approved,2026-09-20 13:47:00,2026-09-23 15:47:00
+156,Sofia Martinez,2026-11-25,480.0,Other,Courier charges for signed client contracts,Approved,2026-11-25 14:22:00,2026-11-27 16:22:00
+157,Liam O'Connor,2026-11-02,3100.0,Food,Team working dinner during release week,Pending,2026-11-02 10:11:00,2026-11-02 10:11:00
+158,Neha Patel,2026-08-28,2150.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Approved,2026-08-28 18:28:00,2026-08-31 21:28:00
+159,Noah Kim,2026-11-26,1950.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Approved,2026-11-26 13:37:00,2026-11-27 16:37:00
+160,Hannah Brooks,2026-10-06,1000.0,Office Supplies,Printer ink cartridges and A4 paper reams,Approved,2026-10-06 13:04:00,2026-10-07 18:04:00
+161,Rohan Verma,2026-09-21,430.0,Other,Courier charges for signed client contracts,Rejected,2026-09-21 18:41:00,2026-09-23 21:41:00
+162,Emily Carter,2026-11-15,310.0,Travel,Airport shuttle and parking charges,Rejected,2026-11-15 14:45:00,2026-11-16 19:45:00
+163,Arjun Nair,2026-11-03,1750.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Approved,2026-11-03 11:23:00,2026-11-06 14:23:00
+164,Sofia Martinez,2026-08-27,10600.0,Accommodation,Two-night hotel stay for client onboarding,Approved,2026-08-27 14:04:00,2026-08-30 15:04:00
+165,Liam O'Connor,2026-11-02,2500.0,Other,Software license renewal for design utility,Pending,2026-11-02 11:58:00,2026-11-02 11:58:00
+166,Neha Patel,2026-10-21,9100.0,Accommodation,Extended stay accommodation for site deployment,Approved,2026-10-21 10:19:00,2026-10-25 13:19:00
+167,Noah Kim,2026-11-23,810.0,Office Supplies,Desk organizer and filing folders,Pending,2026-11-23 13:11:00,2026-11-23 13:11:00
+168,Hannah Brooks,2026-11-07,9900.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-11-07 11:09:00,2026-11-07 11:09:00
+169,Rohan Verma,2026-11-25,8800.0,Accommodation,Two-night hotel stay for client onboarding,Approved,2026-11-25 17:02:00,2026-11-28 22:02:00
+170,Emily Carter,2026-10-17,1750.0,Food,Team working dinner during release week,Rejected,2026-10-17 18:51:00,2026-10-19 22:51:00
+171,Arjun Nair,2026-10-19,660.0,Food,Coffee and refreshments for vendor workshop,Approved,2026-10-19 16:14:00,2026-10-21 19:14:00
+172,Sofia Martinez,2026-10-18,1000.0,Other,Printing and binding of project proposal,Approved,2026-10-18 15:32:00,2026-10-22 17:32:00
+173,Liam O'Connor,2026-11-17,9700.0,Accommodation,Two-night hotel stay for client onboarding,Approved,2026-11-17 14:35:00,2026-11-18 19:35:00
+174,Neha Patel,2026-11-24,320.0,Food,Breakfast during outstation business trip,Rejected,2026-11-24 11:53:00,2026-11-28 12:53:00
+175,Noah Kim,2026-08-13,8200.0,Accommodation,Two-night hotel stay for client onboarding,Pending,2026-08-13 17:23:00,2026-08-13 17:23:00
+176,Hannah Brooks,2026-11-04,2000.0,Office Supplies,Printer ink cartridges and A4 paper reams,Pending,2026-11-04 14:59:00,2026-11-04 14:59:00
+177,Rohan Verma,2026-11-22,4000.0,Accommodation,Business hotel booking for annual summit,Pending,2026-11-22 16:44:00,2026-11-22 16:44:00
+178,Emily Carter,2026-08-20,870.0,Food,Coffee and refreshments for vendor workshop,Approved,2026-08-20 10:01:00,2026-08-23 12:01:00
+179,Arjun Nair,2026-09-02,4200.0,Other,Conference registration pass,Pending,2026-09-02 13:15:00,2026-09-02 13:15:00
+180,Sofia Martinez,2026-10-27,430.0,Travel,Client site visit cab fare (Uber/Ola),Approved,2026-10-27 18:29:00,2026-10-28 19:29:00
+181,Liam O'Connor,2026-09-27,280.0,Travel,Local metro and bus pass for fieldwork,Approved,2026-09-27 11:18:00,2026-10-01 12:18:00
+182,Neha Patel,2026-09-22,1450.0,Office Supplies,Ergonomic wireless mouse and keyboard,Approved,2026-09-22 14:04:00,2026-09-23 18:04:00
+183,Noah Kim,2026-09-14,410.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-09-14 14:50:00,2026-09-15 17:50:00
+184,Hannah Brooks,2026-08-28,399.0,Other,Mobile data top-up for field travel,Pending,2026-08-28 17:21:00,2026-08-28 17:21:00
+185,Rohan Verma,2026-08-22,910.0,Food,Coffee and refreshments for vendor workshop,Approved,2026-08-22 11:04:00,2026-08-26 12:04:00
+186,Emily Carter,2026-11-29,1450.0,Food,Client lunch meeting at business cafe,Rejected,2026-11-29 17:25:00,2026-12-03 20:25:00
+187,Arjun Nair,2026-10-29,9700.0,Accommodation,Two-night hotel stay for client onboarding,Approved,2026-10-29 10:51:00,2026-11-01 14:51:00
+188,Sofia Martinez,2026-08-12,360.0,Office Supplies,"Notebooks, pens, and whiteboard markers",Approved,2026-08-12 16:23:00,2026-08-15 17:23:00
+189,Liam O'Connor,2026-10-10,3200.0,Other,Software license renewal for design utility,Pending,2026-10-10 10:05:00,2026-10-10 10:05:00
+190,Neha Patel,2026-10-24,3600.0,Accommodation,Overnight lodging for regional audit,Approved,2026-10-24 15:10:00,2026-10-28 18:10:00
+191,Noah Kim,2026-09-02,11000.0,Accommodation,Extended stay accommodation for site deployment,Approved,2026-09-02 09:04:00,2026-09-06 12:04:00
+192,Hannah Brooks,2026-11-16,350.0,Other,Printing and binding of project proposal,Pending,2026-11-16 12:49:00,2026-11-16 12:49:00
+193,Rohan Verma,2026-09-13,3400.0,Accommodation,Overnight lodging for regional audit,Rejected,2026-09-13 09:38:00,2026-09-15 13:38:00
+194,Emily Carter,2026-10-09,900.0,Travel,Fuel reimbursement for client travel,Approved,2026-10-09 15:20:00,2026-10-12 17:20:00
+195,Arjun Nair,2026-09-01,790.0,Food,Coffee and refreshments for vendor workshop,Rejected,2026-09-01 10:16:00,2026-09-04 14:16:00
+196,Sofia Martinez,2026-10-29,1550.0,Office Supplies,Ergonomic wireless mouse and keyboard,Pending,2026-10-29 10:28:00,2026-10-29 10:28:00
+197,Liam O'Connor,2026-11-12,1850.0,Office Supplies,Printer ink cartridges and A4 paper reams,Approved,2026-11-12 10:35:00,2026-11-15 13:35:00
+198,Neha Patel,2026-08-25,3900.0,Accommodation,Business hotel booking for annual summit,Rejected,2026-08-25 11:15:00,2026-08-29 12:15:00
+199,Noah Kim,2026-09-22,14500.0,Accommodation,Extended stay accommodation for site deployment,Pending,2026-09-22 10:04:00,2026-09-22 10:04:00
+200,Hannah Brooks,2026-10-26,1750.0,Office Supplies,USB-C hub and HDMI adapter for conference room,Approved,2026-10-26 15:52:00,2026-10-27 17:52:00
+201,Priya Sharma,2026-10-08,790.0,Office Supplies,Desk organizer and filing folders,Pending,2026-10-08 17:40:00,2026-10-08 17:40:00
+202,David Chen,2026-09-20,2550.0,Food,Team working dinner during release week,Approved,2026-09-20 09:53:00,2026-09-21 14:53:00
+203,Priya Sharma,2026-11-13,400.0,Food,Breakfast during outstation business trip,Pending,2026-11-13 17:57:00,2026-11-13 17:57:00
+204,David Chen,2026-10-29,1150.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Approved,2026-10-29 17:17:00,2026-10-31 20:17:00
+205,Priya Sharma,2026-09-13,1700.0,Food,Meals during two-day training conference,Pending,2026-09-13 18:46:00,2026-09-13 18:46:00
+206,David Chen,2026-08-11,699.0,Other,Mobile data top-up for field travel,Pending,2026-08-11 09:05:00,2026-08-11 09:05:00
+207,Priya Sharma,2026-11-29,799.0,Other,Mobile data top-up for field travel,Pending,2026-11-29 18:26:00,2026-11-29 18:26:00
+208,David Chen,2026-09-16,650.0,Travel,Airport shuttle and parking charges,Approved,2026-09-16 13:30:00,2026-09-18 17:30:00
+209,Priya Sharma,2026-11-25,7000.0,Travel,Domestic flight ticket for project kickoff,Approved,2026-11-25 16:13:00,2026-11-28 21:13:00
+210,David Chen,2026-08-16,3400.0,Accommodation,Overnight lodging for regional audit,Pending,2026-08-16 14:32:00,2026-08-16 14:32:00
+211,Priya Sharma,2026-09-24,1260.0,Travel,Train ticket (AC Chair Car) for regional office meeting,Approved,2026-09-24 13:28:00,2026-09-26 15:28:00
+212,David Chen,2026-10-28,880.0,Office Supplies,Desk organizer and filing folders,Pending,2026-10-28 11:52:00,2026-10-28 11:52:00
+213,Priya Sharma,2026-10-24,399.0,Other,Mobile data top-up for field travel,Approved,2026-10-24 16:32:00,2026-10-28 20:32:00
+214,David Chen,2026-12-02,570.0,Travel,Airport shuttle and parking charges,Approved,2026-12-02 12:13:00,2026-12-05 13:13:00
+215,Priya Sharma,2026-10-02,750.0,Other,Printing and binding of project proposal,Approved,2026-10-02 10:27:00,2026-10-04 13:27:00
+216,David Chen,2026-10-19,280.0,Travel,Airport shuttle and parking charges,Approved,2026-10-19 12:23:00,2026-10-22 13:23:00
+217,Priya Sharma,2026-10-08,699.0,Other,Mobile data top-up for field travel,Approved,2026-10-08 10:08:00,2026-10-09 14:08:00
+218,David Chen,2026-09-24,4400.0,Accommodation,Business hotel booking for annual summit,Approved,2026-09-24 15:32:00,2026-09-25 16:32:00
+219,Priya Sharma,2026-09-04,14100.0,Accommodation,Extended stay accommodation for site deployment,Approved,2026-09-04 18:57:00,2026-09-06 21:57:00
+220,David Chen,2026-10-15,699.0,Other,Mobile data top-up for field travel,Approved,2026-10-15 17:34:00,2026-10-19 22:34:00
